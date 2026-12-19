@@ -11,6 +11,9 @@
     <PackageReference Include="Umbraco.Cms.DevelopmentMode.Backoffice"/>
     <PackageReference Include="UmbracoPrism"/>
     <PackageReference Include="Wayfinder.Umbraco"/>
+    <!-- Floor for a transitive dependency (via Microsoft.IdentityModel.Tokens, from OpenIddict/Umbraco): 10.0.15 and
+         below carry GHSA-jhxf-6qff-p2jg (published 2026-12-10); no Umbraco 17.x release resolves 10.0.16 yet. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography"/>
   </ItemGroup>
 
   <ItemGroup>
