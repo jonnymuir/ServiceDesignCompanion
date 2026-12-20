@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Umbraco.Cms" Version="17.8.0" />
+    <PackageVersion Include="Umbraco.Cms" Version="18.4.0" />
     <PackageVersion Include="Umbraco.Cms.DevelopmentMode.Backoffice" Version="17.8.0" />
     <PackageVersion Include="Microsoft.ICU.ICU4C.Runtime" Version="72.1.0.3" />
     <!-- Transitive security floors (GHSA-jhxf-6qff-p2jg, GHSA-fq9x-gv3c-8fxr, GHSA-47j5-f64q-w7xc); see where each is referenced. -->
