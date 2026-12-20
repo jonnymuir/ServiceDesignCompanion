@@ -13,6 +13,14 @@ updates:
         patterns: ["*"]
         update-types: ["minor", "patch"]
     ignore:
+      # The site targets one Umbraco major at a time, as across the estate. A new Umbraco major is a
+      # deliberate, tested move, not an auto-PR; minor and patch updates within it still flow.
+      - dependency-name: "Umbraco.Cms*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "uSync*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Umbraco.Automate*"
+        update-types: ["version-update:semver-major"]
       # .NET LTS only. Packages that ship with each .NET release stay on 10.x, which Microsoft patches until
       # .NET 10 support ends (Nov 2028). They move to 12.x with the planned .NET 12 (next LTS) upgrade. 11.x
       # belongs to the .NET 11 STS release, and some of it (ASP.NET Core) will not even install on net10.0.
